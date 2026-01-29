@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Flexbox Pricing Table</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+      body {
+        font-family: "Sono", sans-serif;
+      }
+
+
+@media (max-width: 900px){
+  .pricing-container{
+    background-color: rgb(224, 227, 231);
+    display: flex;
+    flex-direction: column;
+    flex-basis: 200px;
+    height: 100vh;
+    justify-content:space-around;
+    flex-wrap: nowrap;
+    align-items: center;
+  }
+}
+
+
+      .pricing-plan{
+        background-color: cadetblue;
+        border: 1px solid;
+        height: 200px;
+        align-content: center;
+        align-items: center;
+        justify-content: center;
+        border-radius: 15px;
+        width: 300px;
+        background-color: #bab9b6;}
+
+     
+
+.plan-title{
+  text-align:center;
+  width: 100%;
+  margin: 0px;}
+
+.pricing-container{
+display: flex;
+height: 100vh;
+justify-content:space-around;
+
+flex-wrap: nowrap;
+align-items: center;
+flex-shrink: 1;
+background-color: rgb(224, 227, 231);}
+
+.plan-price{text-align: center;
+  width: 100%;}
+
+.plan-button{text-align: center;
+width: 25%;
+position: relative;
+left: 100px;
+border-radius: 4px;
+background-color: rgb(183, 218, 143)
+;}
+
+    </style>
+  </head>
+
+  <body>
+    <div class="pricing-container">
+      <div class="pricing-plan">
+        <div class="plan-title">Basic</div>
+        <div class="plan-price">$9.99/month</div>
+        <ul class="plan-features">
+          <li>✅ 10GB Storage</li>
+          <li>✅ 1 User</li>
+          <li>🚫 Support</li>
+        </ul>
+        <button class="plan-button">Sign Up</button>
+      </div>
+      <div class="pricing-plan">
+        <div class="plan-title">Standard</div>
+        <div class="plan-price">$19.99/month</div>
+        <ul class="plan-features">
+          <li>✅ 50GB Storage</li>
+          <li>✅ 5 Users</li>
+          <li>✅ Phone &amp; Email Support</li>
+        </ul>
+        <button class="plan-button">Sign Up</button>
+      </div>
+      <div class="pricing-plan">
+        <div class="plan-title">Premium</div>
+        <div class="plan-price">$49.99/month</div>
+        <ul class="plan-features">
+          <li>✅ 100GB Storage</li>
+          <li>✅ 10 Users</li>
+          <li>✅ 24/7 Support</li>
+        </ul>
+        <button class="plan-button">Sign Up</button>
+      </div>
+    </div>
+  </body>
+</html>
